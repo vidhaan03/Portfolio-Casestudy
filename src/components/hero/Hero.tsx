@@ -149,19 +149,31 @@ export function Hero() {
         >
           Product designer who designs and ships end-to-end.{" "}
           <br className="hidden sm:block" />
-          Currently at{" "}
+          Currently at
           <Link
             href="/work/hoomanlabs"
-            className="text-neutral-900 dark:text-neutral-100 underline underline-offset-4 decoration-neutral-400 hover:decoration-neutral-900 dark:hover:decoration-white transition-colors"
+            aria-label="Hoomanlabs"
+            className="ml-1.5 inline-flex items-center align-middle opacity-90 hover:opacity-100 transition-opacity"
           >
-            Hoomanlabs
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/logos/Hooman.svg"
+              alt="Hoomanlabs"
+              className="block h-[0.95em] w-auto dark:invert"
+            />
           </Link>
-          , previously{" "}
+          , previously
           <Link
             href="/work/plivo"
-            className="text-neutral-900 dark:text-neutral-100 underline underline-offset-4 decoration-neutral-400 hover:decoration-neutral-900 dark:hover:decoration-white transition-colors"
+            aria-label="Plivo"
+            className="ml-1.5 inline-flex items-center align-middle opacity-90 hover:opacity-100 transition-opacity"
           >
-            Plivo
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/logos/Plivo.svg"
+              alt="Plivo"
+              className="block h-[1.15em] w-auto dark:invert"
+            />
           </Link>
           .
         </motion.p>
@@ -189,6 +201,13 @@ export function Hero() {
               </li>
             ))}
           </ul>
+
+          <Link
+            href="/create"
+            className="mt-8 inline-flex items-center gap-2 text-[13px] text-neutral-500 hover:text-[#f0603a] transition-colors"
+          >
+            <span aria-hidden>✦</span> see the scrapbook version
+          </Link>
         </motion.div>
       </div>
     </section>

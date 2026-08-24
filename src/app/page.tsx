@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BookCallButton, CalendarIcon } from "@/components/BookCallButton";
 import { Hero } from "@/components/hero/Hero";
 import { WorkGrid } from "@/components/work/WorkGrid";
 import { Reveal } from "@/components/Reveal";
@@ -11,13 +12,18 @@ export default function Home() {
       {/* Work */}
       <section id="work" className="pb-24 scroll-mt-20">
         <Reveal>
-          <p className="text-xs uppercase tracking-[0.18em] text-neutral-500 mb-10 font-medium">
-            Selected work
+          <h2 className="text-xl font-bold tracking-tight text-neutral-900 dark:text-neutral-50">
+            Work
+          </h2>
+          <p className="mt-1.5 text-[15px] text-neutral-600 dark:text-neutral-400">
+            {"A closer look at products I've designed and shipped."}
           </p>
         </Reveal>
-        <Reveal>
-          <WorkGrid />
-        </Reveal>
+        <div className="mt-8">
+          <Reveal>
+            <WorkGrid />
+          </Reveal>
+        </div>
       </section>
 
       {/* About */}
@@ -84,6 +90,13 @@ export default function Home() {
               </svg>
               Download PDF
             </a>
+            <BookCallButton
+              url="https://calendly.com/vidhandubey03/30min"
+              className="group inline-flex h-11 items-center gap-2 rounded-full border border-neutral-300 px-5 text-sm font-medium text-neutral-700 transition-colors hover:bg-neutral-100 dark:border-neutral-700 dark:text-neutral-300 dark:hover:bg-neutral-900"
+            >
+              <CalendarIcon />
+              Book a call
+            </BookCallButton>
           </div>
         </Reveal>
       </section>

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Reveal } from "@/components/Reveal";
 import { ContactClient } from "./ContactClient";
+import { BookCallButton, CalendarIcon } from "@/components/BookCallButton";
 
 export const metadata: Metadata = {
   title: "Get in touch — Vidhan Dubey",
@@ -72,6 +73,25 @@ export default function ContactPage() {
 
       {/* Primary email card (interactive — copy to clipboard) */}
       <ContactClient email={EMAIL} />
+
+      {/* Book a call — Calendly popover */}
+      <Reveal delay={0.08}>
+        <div className="mt-16">
+          <p className="text-xs uppercase tracking-[0.18em] text-neutral-500 mb-4 font-medium">
+            Book a call
+          </p>
+          <p className="mb-5 text-[15px] text-neutral-600 dark:text-neutral-400">
+            Prefer to talk? Grab a 30-minute slot that works for you.
+          </p>
+          <BookCallButton
+            url="https://calendly.com/vidhandubey03/30min"
+            className="group inline-flex h-11 items-center gap-2 rounded-full bg-neutral-900 px-5 text-sm font-medium text-white transition-colors hover:bg-neutral-700 dark:bg-white dark:text-neutral-900 dark:hover:bg-neutral-200"
+          >
+            <CalendarIcon />
+            Book a 30-min call
+          </BookCallButton>
+        </div>
+      </Reveal>
 
       {/* Channel links */}
       <Reveal delay={0.1}>

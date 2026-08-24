@@ -1,17 +1,13 @@
 import Link from "next/link";
 import { caseStudies } from "@/content/case-studies";
 
-/** Flip to true once real cover thumbnails are ready; until then every card
- *  shows an accent-colored placeholder panel. */
+/** Flip to false to show placeholders instead of the cover thumbnails. */
 const SHOW_COVERS = true;
 
 /**
- * Two-column grid of case-study cards.
- *
- * Each card: brand icon + title, a "View" affordance, a tag row (first tag
- * as an accent pill), a short description, and a large accent-tinted panel
- * with the cover screenshot floating on it. Hovering reveals an
- * "Open case study" pill. Pure CSS hover — no client JS needed.
+ * Two-column work grid: a large cover image on top, then a compact meta row
+ * (name · category · category) and a bold descriptive title beneath — the
+ * editorial case-study card layout.
  */
 export function WorkGrid() {
   if (caseStudies.length === 0) {
@@ -23,93 +19,50 @@ export function WorkGrid() {
   }
 
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-16">
+    <div className="grid grid-cols-1 gap-x-6 gap-y-10 md:grid-cols-2">
       {caseStudies.map((cs) => {
         const accent = cs.accent ?? "#404040";
+        const meta = [
+          cs.shortName ?? cs.title,
+          ...(cs.tags ?? []).slice(0, 2),
+        ];
         return (
-          <Link key={cs.slug} href={cs.href} className="group flex flex-col h-full">
-            {/* Title + year, with a "View" affordance. The project's accent
-                appears only as a hover underline under the name — no badge,
-                no colored chip. */}
-            <div className="flex items-baseline justify-between gap-4">
-              <h3 className="text-xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-50">
-                <span className="relative inline-block">
-                  {cs.shortName ?? cs.title}
-                  <span
-                    aria-hidden
-                    className="absolute -bottom-1 left-0 h-[2px] w-full origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-300 ease-out motion-reduce:transition-none"
-                    style={{ backgroundColor: accent }}
-                  />
-                </span>
-                <span className="ml-2 font-normal text-base text-neutral-400 dark:text-neutral-500">
-                  {cs.year}
-                </span>
-                {cs.wip && (
-                  <span className="ml-2 inline-flex items-center rounded-full border border-amber-300 bg-amber-50 px-2 py-0.5 align-middle text-[10px] font-semibold uppercase tracking-[0.1em] text-amber-700 dark:border-amber-500/30 dark:bg-amber-500/10 dark:text-amber-300">
-                    WIP
-                  </span>
-                )}
-              </h3>
-              <span className="shrink-0 inline-flex items-center gap-1 text-sm text-neutral-400 dark:text-neutral-500 group-hover:text-neutral-900 dark:group-hover:text-neutral-100 transition-colors">
-                View
-                <svg
-                  width="12"
-                  height="12"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2.5"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  aria-hidden
-                  className="transition-transform duration-300 ease-out group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transition-none"
-                >
-                  <path d="M7 17 17 7M8 7h9v9" />
-                </svg>
-              </span>
-            </div>
-
-            {/* Metadata: one quiet line, role first then tags. */}
-            <p className="mt-2 text-sm text-neutral-500 dark:text-neutral-400">
-              {[cs.role, ...(cs.tags ?? [])].join("  ·  ")}
-            </p>
-
-            {/* Description — clamped to a fixed height so every card's text
-                block is the same size and the panels below line up. */}
-            <p className="mt-3 text-neutral-600 dark:text-neutral-400 leading-relaxed line-clamp-2 min-h-[3.25rem]">
-              {cs.summary}
-            </p>
-
-            {/* Accent panel with floating cover screenshot. `mt-auto` pushes
-                it to the bottom of the (equal-height) card so panels align
-                across the row. */}
-            <div className="mt-auto pt-5">
-              <div
-                className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-neutral-200 dark:border-neutral-800"
-                style={{ backgroundColor: accent }}
-              >
+          <Link key={cs.slug} href={cs.href} className="group block">
+            {/* Cover */}
+            <div
+              className="relative aspect-[16/9] overflow-hidden rounded-xl border border-neutral-200 dark:border-neutral-800"
+              style={{ backgroundColor: accent }}
+            >
               {SHOW_COVERS && cs.cover ? (
                 // eslint-disable-next-line @next/next/no-img-element
                 <img
                   src={cs.cover}
                   alt={`${cs.shortName ?? cs.title} preview`}
-                  className="absolute inset-0 h-full w-full object-cover"
+                  className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.015]"
                 />
               ) : (
-                <div className="absolute inset-0 grid place-items-center px-6 text-center text-white/80 text-sm font-medium">
+                <div className="absolute inset-0 grid place-items-center px-6 text-center text-sm font-medium text-white/80">
                   Thumbnail coming soon
                 </div>
               )}
-
-              {/* Hover: darken + CTA pill */}
-              <div className="absolute inset-0 bg-black/0 group-hover:bg-black/15 transition-colors" />
-              <div className="absolute inset-0 grid place-items-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                <span className="rounded-full bg-black text-white text-sm font-medium px-4 py-2 shadow-lg">
-                  Open case study
+              {cs.wip && (
+                <span className="absolute right-3 top-3 rounded-full border border-amber-300 bg-amber-50/95 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.1em] text-amber-700 backdrop-blur dark:border-amber-500/30 dark:bg-amber-500/20 dark:text-amber-200">
+                  WIP
                 </span>
-              </div>
-              </div>
+              )}
             </div>
+
+            {/* Meta row */}
+            <div className="mt-3.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13px] text-neutral-500 dark:text-neutral-400">
+              {meta.map((m, i) => (
+                <span key={i}>{m}</span>
+              ))}
+            </div>
+
+            {/* Title */}
+            <h3 className="mt-1.5 max-w-[34ch] text-base font-semibold leading-snug tracking-tight text-neutral-900 transition-opacity group-hover:opacity-70 dark:text-neutral-50 sm:text-lg">
+              {cs.title}
+            </h3>
           </Link>
         );
       })}
