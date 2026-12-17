@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 // Change these two with each release; the app's own updates read latest.json in the same folder.
-const VERSION = "0.3.1";
+const VERSION = "0.3.2";
 const DOWNLOAD = `/switchyard/Switchyard-${VERSION}-mac-apple-silicon.zip`;
 
 const FEATURES: { title: string; body: string }[] = [

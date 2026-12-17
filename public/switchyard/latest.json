@@ -1,11 +1,11 @@
 {
-  "version": "0.3.1",
-  "notes": "Markdown: task lists, footnotes and math in replies, formatted .md files, and saving replies as .md.",
-  "pub_date": "2026-12-17T06:52:03Z",
+  "version": "0.3.2",
+  "notes": "Tables in chat keep short words whole.",
+  "pub_date": "2026-12-17T06:57:34Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaDBBcy8zSnFWODFzcjJsMzUreFcva2lFWi9aOFMvVVpLTWJPaFBTQU92RUFITm5OY0x4OVZmZmZPaFA1YW53ZzNoWWMvRkpJWUtONm5XbVFodW53KzRhRWlGaVdhMUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDkwMzIyCWZpbGU6U3dpdGNoeWFyZC5hcHAudGFyLmd6CXZlcnNpb246MC4zLjEKWWpJaUVtU0FRdEN0QVlsUnhmNEZNT2VWUDdlcU9xc05yakJiZ2phaHgyTXZIWGRScVNYc1ppZ2s4VXltd2hCK1dFQTNvK0tPOXlRTTVIYmNWTDZnQlE9PQo=",
-      "url": "https://portfolio-casestudy-4vxw.vercel.app/switchyard/Switchyard-0.3.1-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaDBBcy8zSnFWODJ6WlMwRXkxTnFWeXk5Y1AwOWZGSEZpS2U2QjBnYzZ2NWk3MVhRRXIvRFgyaVRIQkdJdXVveUtva25ONUhjdWdUZ3FXYVFlM0l6bUw4UENFNjNUR0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDkwNjU0CWZpbGU6U3dpdGNoeWFyZC5hcHAudGFyLmd6CXZlcnNpb246MC4zLjIKdTF6Tm5sQlo5T2sxMWs0MFZzbkRuNVBPbEVXYXJNM0tuUWJuc1J4UTVGb0ZQaCtJZ1dnWXFJcGN0UU1wSkZIRU9LSHRNVTBPTTFFdHRMUEtaY0I3QWc9PQo=",
+      "url": "https://portfolio-casestudy-4vxw.vercel.app/switchyard/Switchyard-0.3.2-aarch64.app.tar.gz"
     }
   }
 }
