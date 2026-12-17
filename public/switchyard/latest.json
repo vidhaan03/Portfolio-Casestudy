@@ -1,11 +1,11 @@
 {
-  "version": "0.3.0",
-  "notes": "Updates from inside the app, easier-to-read chat text.",
-  "pub_date": "2026-12-17T06:38:01Z",
+  "version": "0.3.1",
+  "notes": "Markdown: task lists, footnotes and math in replies, formatted .md files, and saving replies as .md.",
+  "pub_date": "2026-12-17T06:52:03Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaDBBcy8zSnFWODd0cEttdGxRYjV5a0lxT2c1akwxenhYZDRUcXJBN2ZjcFI4dENiQlBzUGpuMlRZMm9RRHJmYjQ4Mnd4VzRBY2xOTFJLTWRQL20xR2ZNSGpSakFQSmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg5NDcyCWZpbGU6U3dpdGNoeWFyZC5hcHAudGFyLmd6CXZlcnNpb246MC4zLjAKUlVKQ3BqZVdYbDlCVU52YmNoK1hKTmdJQTZweXlFS2tndW1zTEoybHhwVGM0d0cyNzcwZ0toRFRLeHZSNFE2VjMxOHQ3eGdEMWI1bGIzeWdMNlhGRFE9PQo=",
-      "url": "https://portfolio-casestudy-4vxw.vercel.app/switchyard/Switchyard-0.3.0-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaDBBcy8zSnFWODFzcjJsMzUreFcva2lFWi9aOFMvVVpLTWJPaFBTQU92RUFITm5OY0x4OVZmZmZPaFA1YW53ZzNoWWMvRkpJWUtONm5XbVFodW53KzRhRWlGaVdhMUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDkwMzIyCWZpbGU6U3dpdGNoeWFyZC5hcHAudGFyLmd6CXZlcnNpb246MC4zLjEKWWpJaUVtU0FRdEN0QVlsUnhmNEZNT2VWUDdlcU9xc05yakJiZ2phaHgyTXZIWGRScVNYc1ppZ2s4VXltd2hCK1dFQTNvK0tPOXlRTTVIYmNWTDZnQlE9PQo=",
+      "url": "https://portfolio-casestudy-4vxw.vercel.app/switchyard/Switchyard-0.3.1-aarch64.app.tar.gz"
     }
   }
 }

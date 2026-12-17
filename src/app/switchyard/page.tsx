@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 // Change these two with each release; the app's own updates read latest.json in the same folder.
-const VERSION = "0.3.0";
+const VERSION = "0.3.1";
 const DOWNLOAD = `/switchyard/Switchyard-${VERSION}-mac-apple-silicon.zip`;
 
 const FEATURES: { title: string; body: string }[] = [
@@ -77,7 +77,7 @@ export default function SwitchyardPage() {
             Download for Mac
           </a>
           <span className="text-sm text-neutral-500">
-            Version {VERSION} · Apple silicon · 7 MB
+            Version {VERSION} · Apple silicon · 8 MB
           </span>
         </div>
       </Reveal>
