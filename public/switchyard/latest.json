@@ -1,11 +1,11 @@
 {
-  "version": "0.3.3",
-  "notes": "Markdown blocks in replies show formatted, with the source and a copy button.",
-  "pub_date": "2026-12-17T08:35:24Z",
+  "version": "0.3.4",
+  "notes": "A lighter approval card. Don't-ask-again choices last for the whole chat. Tables fit inside Markdown blocks.",
+  "pub_date": "2026-12-17T08:50:05Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaDBBcy8zSnFWODhQN2lKbHVPQTNWKy9WeGVUSFJtbkh1Smp0REt4SUlGZ2lLRkR3M0QxQmowQy9lNlhocXd6S2YvamlWcDY4Z0JCam5MK3lobEpwdnMvKzQ2Ti9IMlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk2NTI0CWZpbGU6U3dpdGNoeWFyZC5hcHAudGFyLmd6CXZlcnNpb246MC4zLjMKelFrUXlKemkwUUMrTFBQa0hGeXovVXNhUW5SbThLUkR0SFhVbGV1VTc1bzFjTmlEN1UyODFqTG8rRUFRc09UU1RRaFJqc1poOG9IN2VEVmJkSVBnQmc9PQo=",
-      "url": "https://portfolio-casestudy-4vxw.vercel.app/switchyard/Switchyard-0.3.3-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaDBBcy8zSnFWODYwdEY0RTYyQUVSSjlMZHA2MFJWbGJVWmVrUVgwWFVqMGI4LzkwNGpnOEU2a2VrazI5V2lmYXoyRGJXeC9jYU9BeHROcjlnQndZL2xzQ25GalBjdGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk3NDA1CWZpbGU6U3dpdGNoeWFyZC5hcHAudGFyLmd6CXZlcnNpb246MC4zLjQKZjlaUTIyTm1YdStaSDJhZjNwMCs1ZkVEZUtsdC9uM0w0dkJuMUxlM0VLUDRGZ0g4d2IxS1dkcEthQncvSXdUNWFHeHJ0UWYrRE4zOC9ja0kzN1diQmc9PQo=",
+      "url": "https://portfolio-casestudy-4vxw.vercel.app/switchyard/Switchyard-0.3.4-aarch64.app.tar.gz"
     }
   }
 }
