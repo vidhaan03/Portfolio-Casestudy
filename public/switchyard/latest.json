@@ -1,0 +1,11 @@
+{
+  "version": "0.3.0",
+  "notes": "Updates from inside the app, easier-to-read chat text.",
+  "pub_date": "2026-12-17T06:38:01Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaDBBcy8zSnFWODd0cEttdGxRYjV5a0lxT2c1akwxenhYZDRUcXJBN2ZjcFI4dENiQlBzUGpuMlRZMm9RRHJmYjQ4Mnd4VzRBY2xOTFJLTWRQL20xR2ZNSGpSakFQSmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg5NDcyCWZpbGU6U3dpdGNoeWFyZC5hcHAudGFyLmd6CXZlcnNpb246MC4zLjAKUlVKQ3BqZVdYbDlCVU52YmNoK1hKTmdJQTZweXlFS2tndW1zTEoybHhwVGM0d0cyNzcwZ0toRFRLeHZSNFE2VjMxOHQ3eGdEMWI1bGIzeWdMNlhGRFE9PQo=",
+      "url": "https://portfolio-casestudy-4vxw.vercel.app/switchyard/Switchyard-0.3.0-aarch64.app.tar.gz"
+    }
+  }
+}
