@@ -1,11 +1,11 @@
 {
-  "version": "0.3.2",
-  "notes": "Tables in chat keep short words whole.",
-  "pub_date": "2026-12-17T06:57:34Z",
+  "version": "0.3.3",
+  "notes": "Markdown blocks in replies show formatted, with the source and a copy button.",
+  "pub_date": "2026-12-17T08:35:24Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaDBBcy8zSnFWODJ6WlMwRXkxTnFWeXk5Y1AwOWZGSEZpS2U2QjBnYzZ2NWk3MVhRRXIvRFgyaVRIQkdJdXVveUtva25ONUhjdWdUZ3FXYVFlM0l6bUw4UENFNjNUR0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDkwNjU0CWZpbGU6U3dpdGNoeWFyZC5hcHAudGFyLmd6CXZlcnNpb246MC4zLjIKdTF6Tm5sQlo5T2sxMWs0MFZzbkRuNVBPbEVXYXJNM0tuUWJuc1J4UTVGb0ZQaCtJZ1dnWXFJcGN0UU1wSkZIRU9LSHRNVTBPTTFFdHRMUEtaY0I3QWc9PQo=",
-      "url": "https://portfolio-casestudy-4vxw.vercel.app/switchyard/Switchyard-0.3.2-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaDBBcy8zSnFWODhQN2lKbHVPQTNWKy9WeGVUSFJtbkh1Smp0REt4SUlGZ2lLRkR3M0QxQmowQy9lNlhocXd6S2YvamlWcDY4Z0JCam5MK3lobEpwdnMvKzQ2Ti9IMlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk2NTI0CWZpbGU6U3dpdGNoeWFyZC5hcHAudGFyLmd6CXZlcnNpb246MC4zLjMKelFrUXlKemkwUUMrTFBQa0hGeXovVXNhUW5SbThLUkR0SFhVbGV1VTc1bzFjTmlEN1UyODFqTG8rRUFRc09UU1RRaFJqc1poOG9IN2VEVmJkSVBnQmc9PQo=",
+      "url": "https://portfolio-casestudy-4vxw.vercel.app/switchyard/Switchyard-0.3.3-aarch64.app.tar.gz"
     }
   }
 }
