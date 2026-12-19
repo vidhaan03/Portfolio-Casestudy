@@ -1,11 +1,11 @@
 {
-  "version": "0.3.4",
-  "notes": "A lighter approval card. Don't-ask-again choices last for the whole chat. Tables fit inside Markdown blocks.",
-  "pub_date": "2026-12-17T08:50:05Z",
+  "version": "0.3.5",
+  "notes": "ChatGPT: Claude can ask it for a second opinion, and it can review Claude's changes.",
+  "pub_date": "2026-12-19T05:27:17Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaDBBcy8zSnFWODYwdEY0RTYyQUVSSjlMZHA2MFJWbGJVWmVrUVgwWFVqMGI4LzkwNGpnOEU2a2VrazI5V2lmYXoyRGJXeC9jYU9BeHROcjlnQndZL2xzQ25GalBjdGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk3NDA1CWZpbGU6U3dpdGNoeWFyZC5hcHAudGFyLmd6CXZlcnNpb246MC4zLjQKZjlaUTIyTm1YdStaSDJhZjNwMCs1ZkVEZUtsdC9uM0w0dkJuMUxlM0VLUDRGZ0g4d2IxS1dkcEthQncvSXdUNWFHeHJ0UWYrRE4zOC9ja0kzN1diQmc9PQo=",
-      "url": "https://portfolio-casestudy-4vxw.vercel.app/switchyard/Switchyard-0.3.4-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaDBBcy8zSnFWOC92TllvQUx5enhCTzZKNFFqWDkrR3FndjBHMFVMb0tpMSt6cWJIZ3hGZXhOdzY0c3JMN1FaRHJIRXc5ZWlGOU14U01HVEtLOUlMQW5Vd2ZFY0x1T1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjU4MDM2CWZpbGU6U3dpdGNoeWFyZC5hcHAudGFyLmd6CXZlcnNpb246MC4zLjUKSVllWFMrVzIycEhuTWViUDh2MytXMFp2RFpFUTdRbWlRZXY5R2R1b0dxNDNNL1d0RldnNmVEN1pUZlVjSFRCZFB4V1NMYzBDcDdGeXR3SFhVbHdFQ2c9PQo=",
+      "url": "https://portfolio-casestudy-4vxw.vercel.app/switchyard/Switchyard-0.3.5-aarch64.app.tar.gz"
     }
   }
 }
